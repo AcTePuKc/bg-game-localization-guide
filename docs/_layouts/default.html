@@ -8,16 +8,21 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ site.title | escape }}">
   <meta property="og:description" content="{{ site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
 </head>
 <body>
   <header>
-    <h1>{{ site.title | escape }}</h1>
-    <p>Намерете текста, подгответе превода и проверете дали играта го зарежда. Ръководството разглежда основните енджини и формати с примери за Windows.</p>
-    <p>Ако не знаете откъде да започнете, <a href="#identify-game">проверете по файловете на играта</a>.</p>
+    <div class="container">
+      <h1>{{ site.title | escape }}</h1>
+      <p>Намерете текста, подгответе превода и проверете дали играта го зарежда. Ръководството разглежда основните енджини и формати с примери за Windows.</p>
+      <p>Ако не знаете откъде да започнете, <a href="#identify-game">проверете по файловете на играта</a>.</p>
+    </div>
   </header>
-  {{ content }}
-  <footer>
+  <div class="container guide-content">
+    {{ content }}
+  </div>
+  <footer class="container guide-footer">
     <p>Адаптация на ръководство на Piggsy. Използвано с разрешение.</p>
   </footer>
 </body>
