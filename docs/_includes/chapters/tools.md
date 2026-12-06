@@ -105,3 +105,15 @@
 Преглед и създаване на ZIP архиви. Може да отвори ZIP-съвместими пакети на CryEngine.
 
 [Изтегляне](https://www.7-zip.org/download.html)
+
+<h3 id="winrar">WinRAR</h3>
+
+Архиватор за Windows с поддръжка за отваряне и създаване на ZIP архиви.
+
+[Официална страница](https://www.rarlab.com/)
+
+<h3 id="windows-zip">File Explorer</h3>
+
+Вградените функции на Windows за създаване и извличане на ZIP архиви.
+
+[Документация на Microsoft](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files)
