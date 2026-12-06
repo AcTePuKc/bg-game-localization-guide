@@ -22,6 +22,7 @@
 | `data.win` до изпълнимия файл | [GameMaker](#gamemaker) |
 | Един `.html` файл, `index.html` с папки за данни или `resources\app.asar` | [HTML и JavaScript](#html-games) |
 | Папка `game` с `.rpy`, `.rpyc` или `.rpa`, понякога с `game/tl/` | [Ren’Py](#renpy) |
+| `rpg_core.js` или `rmmz_core.js` до папка с JSON данни; при по-стари версии `.rxdata`, `.rvdata` или `.rvdata2` | [RPG Maker](#rpg-maker) |
 
 Разширението `.pak` само по себе си не определя енджина. Погледнете къде се намира пакетът и как се казват файловете около него, преди да изберете инструмент.
 
