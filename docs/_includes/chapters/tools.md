@@ -99,3 +99,9 @@
 Графичен инструмент за създаване и прилагане на двоични кръпки във формат xdelta. Работи с оригиналния файл и проверено модифицирано копие.
 
 [Изтегляне](https://github.com/marco-calautti/DeltaPatcher/releases)
+
+<h3 id="seven-zip">7-Zip</h3>
+
+Преглед и създаване на ZIP архиви. Може да отвори ZIP-съвместими пакети на CryEngine.
+
+[Изтегляне](https://www.7-zip.org/download.html)
