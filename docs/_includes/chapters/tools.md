@@ -87,3 +87,9 @@
 Конзолен инструмент за работа с Io Store контейнери `.utoc` и `.ucas`.
 
 [Официално хранилище](https://github.com/trumank/retoc)
+
+<h3 id="godot-re-tools">Godot RE Tools</h3>
+
+Преглед и извличане на Godot пакети `.pck` и възстановяване на ресурси от поддържани експорти.
+
+[Изтегляне](https://github.com/GDRETools/gdsdecomp/releases)
