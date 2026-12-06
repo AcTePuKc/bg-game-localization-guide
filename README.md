@@ -1,9 +1,16 @@
 # Ръководство за превод на игри на български
 
-Сайтът използва Jekyll. Съдържанието за превод е в отделни Markdown файлове в `docs/_includes/chapters/`. Заглавията и подредбата на менюто са в `docs/_data/chapters.yml`.
+[Отворете ръководството](https://actepukc.github.io/bg-game-localization-guide/)
 
-В GitHub отвори **Settings → Pages**, избери **Deploy from a branch**, после **main → /docs** и запази. Папката `docs/` е източникът на сайта. Jekyll използва относителен адрес за CSS, включително при публикуване под името на хранилището.
+Главите са отделни Markdown страници в `docs/`. Подредбата на менюто е в `mkdocs.yml`.
 
-Работният опис на изображенията е извън `docs/`. Дръж описа извън публичното хранилище, ако искаш препратките да останат само в работното копие. При заснемане на нови български примери добавяй файловете в `docs/images/` и използвай филтъра `relative_url` за пътищата към тях.
+## Локален преглед под Windows
 
-За локален преглед на Windows при инсталирани Ruby и Jekyll изпълни `jekyll serve --source docs` от основната папка на проекта.
+```powershell
+py -m pip install -r requirements.txt
+py -m mkdocs serve
+```
+
+Отворете `http://127.0.0.1:8000/`. За проверка на компилацията изпълнете `py -m mkdocs build --strict`.
+
+GitHub Pages използва **GitHub Actions** като източник. Промените в `main` се публикуват от работния процес `Publish documentation`.
