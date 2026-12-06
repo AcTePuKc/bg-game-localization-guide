@@ -10,12 +10,6 @@
 
 [Отвори PCGamingWiki](https://www.pcgamingwiki.com/)
 
-<h3 id="notepad-plus-plus">Notepad++</h3>
-
-Редактор за езикови файлове като `.int`, с избор на кодиране.
-
-[Изтегляне](https://notepad-plus-plus.org/downloads/)
-
 <h3 id="bepinex">BepInEx</h3>
 
 Зарежда плъгини за Unity. Изберете версия според играта и Mono или IL2CPP.
@@ -117,3 +111,31 @@
 Вградените функции на Windows за създаване и извличане на ZIP архиви.
 
 [Документация на Microsoft](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files)
+
+<h3 id="text-editors">Текстови редактори</h3>
+
+За XML, JSON, PO и други текстови файлове използвайте редактор, в който можете да проверите и запазите кодирането на оригинала.
+
+<h4 id="notepad-plus-plus">Notepad++</h4>
+
+Редактор за Windows с избор на кодиране и оцветяване на синтаксиса.
+
+[Изтегляне](https://notepad-plus-plus.org/downloads/)
+
+<h4 id="vs-code">Visual Studio Code (VS Code)</h4>
+
+Подходящ за работа с папка от езикови файлове, търсене в целия проект и сравняване на файлове.
+
+[Изтегляне](https://code.visualstudio.com/download)
+
+<h4 id="sublime-text">Sublime Text</h4>
+
+Текстов редактор с търсене в множество файлове и преносима версия за Windows.
+
+[Изтегляне](https://www.sublimetext.com/download)
+
+<h4 id="vscodium">VSCodium</h4>
+
+Самостоятелна дистрибуция на редактора, изградена от отворения код на VS Code.
+
+[Инсталиране](https://vscodium.com/install/)
