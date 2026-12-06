@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-<nav aria-label="Съдържание">
+<nav aria-labelledby="guide-contents">
+  <h2 id="guide-contents">Съдържание</h2>
   <ul>
     {% for chapter in site.data.chapters %}
     <li><a href="#{{ chapter.id }}">{{ chapter.title | escape }}</a></li>
