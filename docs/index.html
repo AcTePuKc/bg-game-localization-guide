@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<nav aria-label="Съдържание">
+  <ul>
+    {% for chapter in site.data.chapters %}
+    <li><a href="#{{ chapter.id }}">{{ chapter.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+<main>
+  {% for chapter in site.data.chapters %}
+  {% assign chapter_file = chapter.id | prepend: 'chapters/' | append: '.md' %}
+  {% capture chapter_text %}{% include {{ chapter_file }} %}{% endcapture %}
+  <section id="{{ chapter.id }}">
+    <h2>{{ chapter.title | escape }}</h2>
+    {{ chapter_text | markdownify }}
+  </section>
+  {% endfor %}
+</main>

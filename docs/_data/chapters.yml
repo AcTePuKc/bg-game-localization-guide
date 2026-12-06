@@ -1,0 +1,16 @@
+- id: intro
+  title: Въведение
+- id: unity
+  title: Unity
+- id: ue3
+  title: Unreal Engine 3
+- id: ue
+  title: Unreal Engine 4 и 5
+- id: godot
+  title: Godot
+- id: cryengine
+  title: CryEngine
+- id: gamemaker
+  title: GameMaker
+- id: tools
+  title: Инструменти и ресурси

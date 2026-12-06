@@ -1,0 +1,18 @@
+html {
+  color-scheme: light dark;
+  font: 100%/1.65 system-ui, sans-serif;
+}
+body {
+  max-width: 72ch;
+  margin: 0 auto;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+h1, h2 {
+  line-height: 1.2;
+}
+nav, footer {
+  border-block-start: 1px solid currentColor;
+}
+section {
+  margin-block: 2rem;
+}
