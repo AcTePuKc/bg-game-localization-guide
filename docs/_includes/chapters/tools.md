@@ -1,1 +1,59 @@
-{% comment %}Добавете текста за този раздел тук.{% endcomment %}
+<h3 id="steamdb">SteamDB</h3>
+
+Справка за игри и техните файлове в Steam.
+
+[Отвори SteamDB](https://steamdb.info/)
+
+<h3 id="pcgamingwiki">PCGamingWiki</h3>
+
+Справка за енджина, настройките и файловете на конкретна игра.
+
+[Отвори PCGamingWiki](https://www.pcgamingwiki.com/)
+
+<h3 id="notepad-plus-plus">Notepad++</h3>
+
+Редактор за езикови файлове като `.int`, с избор на кодиране.
+
+[Изтегляне](https://notepad-plus-plus.org/downloads/)
+
+<h3 id="bepinex">BepInEx</h3>
+
+Зарежда плъгини за Unity. Изберете версия според играта и Mono или IL2CPP.
+
+[Документация за инсталиране](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
+
+<h3 id="melonloader">MelonLoader</h3>
+
+Зарежда модове за Unity игри с Mono или IL2CPP.
+
+[Официално хранилище](https://github.com/LavaGang/MelonLoader)
+
+<h3 id="uabea">UABEA</h3>
+
+Преглед и редакция на Unity ресурси и AssetBundles.
+
+[Изтегляне](https://github.com/nesrak1/UABEA/releases)
+
+<h3 id="upk-explorer">UPK Explorer for UE2-UE3</h3>
+
+Преглед на поддържани пакети `.upk` и работа с ресурси и текстури.
+
+[Страница на инструмента](https://www.nexusmods.com/site/mods/587)
+
+<h3 id="jpexs-ffdec">JPEXS Free Flash Decompiler (FFDec)</h3>
+
+Редактиране на вградени шрифтове и други ресурси в `.swf`.
+
+[Изтегляне](https://github.com/jindrapetrik/jpexs-decompiler/releases)
+
+<h3 id="locresstudio">LocresStudio</h3>
+
+Редактиране на файлове за локализация на Unreal Engine `.locres`.
+
+[Изтегляне](https://github.com/AcTePuKc/LocresStudio/releases)
+
+<h3 id="uelockit">UELocKit</h3>
+
+Подготовка и пакетиране на преводи за Unreal Engine.
+
+[Документация](https://actepukc.github.io/uelockit/)
