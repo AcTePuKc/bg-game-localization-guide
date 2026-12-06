@@ -63,3 +63,27 @@
 Подготовка и пакетиране на преводи за Unreal Engine.
 
 [Документация](https://actepukc.github.io/uelockit/)
+
+<h3 id="unreallocres">UnrealLocres</h3>
+
+Конзолен инструмент за извличане на текст от `.locres` и връщане на превода в нов `.locres`.
+
+[Официално хранилище](https://github.com/akintos/UnrealLocres)
+
+<h3 id="unrealpak">UnrealPak</h3>
+
+Инструмент от комплекта на Unreal Engine за създаване и преглед на `.pak` архиви.
+
+[Документация за пакетиране в Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project)
+
+<h3 id="repak">repak</h3>
+
+Конзолен инструмент за създаване, извличане и преглед на `.pak` архиви.
+
+[Официално хранилище](https://github.com/trumank/repak)
+
+<h3 id="retoc">retoc</h3>
+
+Конзолен инструмент за работа с Io Store контейнери `.utoc` и `.ucas`.
+
+[Официално хранилище](https://github.com/trumank/retoc)
