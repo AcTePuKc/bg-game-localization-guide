@@ -14,6 +14,7 @@
 | `.pck` до изпълнимия файл или Godot проект с `project.godot` | [Godot](#godot) |
 | Езикови архиви като `English_XML.pak` в папка `Localization` | [CryEngine](#cryengine) |
 | `data.win` до изпълнимия файл | [GameMaker](#gamemaker) |
+| Един `.html` файл, `index.html` с папки за данни или `resources\app.asar` | [HTML и JavaScript](#html-games) |
 
 Разширението `.pak` само по себе си не определя енджина. Погледнете къде се намира пакетът и как се казват файловете около него, преди да изберете инструмент.
 
