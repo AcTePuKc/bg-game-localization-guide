@@ -46,6 +46,12 @@
 
 [Изтегляне](https://github.com/jindrapetrik/jpexs-decompiler/releases)
 
+<h3 id="fmodel">FModel</h3>
+
+Преглед на архиви на Unreal Engine 4 и 5 и извличане на ресурси, включително файлове за локализация.
+
+[Официално хранилище](https://github.com/4sval/FModel)
+
 <h3 id="locresstudio">LocresStudio</h3>
 
 Редактиране на файлове за локализация на Unreal Engine `.locres`.
