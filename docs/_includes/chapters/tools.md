@@ -139,3 +139,9 @@
 Самостоятелна дистрибуция на редактора, изградена от отворения код на VS Code.
 
 [Инсталиране](https://vscodium.com/install/)
+
+<h3 id="undertale-mod-tool">UndertaleModTool</h3>
+
+Преглед и редактиране на поддържани файлове с данни на GameMaker, включително `data.win`. Има инструменти за извличане на текст, шрифтове и изображения.
+
+[Изтегляне](https://github.com/UnderminersTeam/UndertaleModTool/releases)
