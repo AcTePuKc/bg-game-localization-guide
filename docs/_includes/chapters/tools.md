@@ -93,3 +93,9 @@
 Преглед и извличане на Godot пакети `.pck` и възстановяване на ресурси от поддържани експорти.
 
 [Изтегляне](https://github.com/GDRETools/gdsdecomp/releases)
+
+<h3 id="delta-patcher">Delta Patcher</h3>
+
+Графичен инструмент за създаване и прилагане на двоични кръпки във формат xdelta. Работи с оригиналния файл и проверено модифицирано копие.
+
+[Изтегляне](https://github.com/marco-calautti/DeltaPatcher/releases)
